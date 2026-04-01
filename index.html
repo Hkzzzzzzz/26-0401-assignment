@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人主页 | My Portfolio</title>
+  <meta name="description" content="个人网站 – 展示技能、项目与联系方式" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Google Fonts (preconnect for performance) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="nav__logo">
+        <span class="nav__logo-bracket">&lt;</span>Dev<span class="nav__logo-bracket">/&gt;</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="切换导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__list" id="navList">
+        <li><a href="#about"   class="nav__link">关于我</a></li>
+        <li><a href="#skills"  class="nav__link">技能</a></li>
+        <li><a href="#projects" class="nav__link">项目</a></li>
+        <li><a href="#contact" class="nav__link">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-shapes">
+        <div class="shape shape--1"></div>
+        <div class="shape shape--2"></div>
+        <div class="shape shape--3"></div>
+      </div>
+      <div class="container hero__content">
+        <p class="hero__greeting animate-fade-up">你好，我是</p>
+        <h1 class="hero__name animate-fade-up delay-1">
+          <span class="hero__first">张</span><span class="hero__last">明远</span>
+        </h1>
+        <div class="hero__role animate-fade-up delay-2">
+          <span class="hero__role-prefix">一名</span>
+          <span class="hero__role-text" id="typedText"></span>
+          <span class="hero__cursor">|</span>
+        </div>
+        <p class="hero__desc animate-fade-up delay-3">
+          热爱探索技术与设计的交汇点，致力于打造优雅、高效的数字体验。
+        </p>
+        <div class="hero__cta animate-fade-up delay-4">
+          <a href="#projects" class="btn btn--primary">查看项目</a>
+          <a href="#contact"  class="btn btn--outline">联系我</a>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll-hint" aria-label="向下滚动">
+        <div class="scroll-arrow"></div>
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">关于我</h2>
+        <div class="about__grid">
+          <div class="about__avatar reveal">
+            <div class="avatar-wrapper">
+              <div class="avatar-ring"></div>
+              <div class="avatar-placeholder">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="50" cy="36" r="20" fill="currentColor" opacity=".8"/>
+                  <ellipse cx="50" cy="85" rx="32" ry="22" fill="currentColor" opacity=".6"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="about__text reveal delay-1">
+            <h3>构建有意义的事物</h3>
+            <p>
+              我是一名全栈开发者，专注于 Web 应用与用户体验设计。
+              拥有扎实的计算机科学基础，擅长将复杂问题拆解为优雅的解决方案。
+            </p>
+            <p>
+              在校期间深耕算法、数据结构与系统架构，课余时间乐于探索
+              前沿技术框架，持续学习并输出高质量项目。
+            </p>
+            <ul class="about__info">
+              <li><span class="label">🎓 教育</span>某大学 · 计算机科学</li>
+              <li><span class="label">📍 位置</span>中国</li>
+              <li><span class="label">💼 方向</span>全栈开发 / UI 设计</li>
+              <li><span class="label">📬 邮箱</span>hello@example.com</li>
+            </ul>
+            <a href="#" class="btn btn--primary btn--sm" download>下载简历</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="skills section section--alt" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal">技能栈</h2>
+        <p class="section__subtitle reveal">我擅长的技术与工具</p>
+
+        <div class="skills__categories reveal">
+          <button class="skills__tab active" data-target="frontend">前端</button>
+          <button class="skills__tab" data-target="backend">后端</button>
+          <button class="skills__tab" data-target="tools">工具</button>
+        </div>
+
+        <div class="skills__panel active" id="frontend">
+          <div class="skills__grid">
+            <div class="skill-card reveal">
+              <div class="skill-card__icon skill-card__icon--html">HTML5</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>HTML5</span><span class="skill-card__level">95%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="95"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal delay-1">
+              <div class="skill-card__icon skill-card__icon--css">CSS3</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>CSS3 / Sass</span><span class="skill-card__level">90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="90"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal delay-2">
+              <div class="skill-card__icon skill-card__icon--js">JS</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>JavaScript / TypeScript</span><span class="skill-card__level">88%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="88"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal delay-3">
+              <div class="skill-card__icon skill-card__icon--react">⚛</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>React / Vue</span><span class="skill-card__level">82%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="82"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__panel" id="backend">
+          <div class="skills__grid">
+            <div class="skill-card reveal">
+              <div class="skill-card__icon skill-card__icon--node">Node</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>Node.js / Express</span><span class="skill-card__level">80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="80"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal delay-1">
+              <div class="skill-card__icon skill-card__icon--python">Py</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>Python / Flask</span><span class="skill-card__level">78%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="78"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal delay-2">
+              <div class="skill-card__icon skill-card__icon--db">DB</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>MySQL / MongoDB</span><span class="skill-card__level">75%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="75"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal delay-3">
+              <div class="skill-card__icon skill-card__icon--java">Java</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>Java / Spring</span><span class="skill-card__level">70%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__panel" id="tools">
+          <div class="skills__grid">
+            <div class="skill-card reveal">
+              <div class="skill-card__icon skill-card__icon--git">Git</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>Git / GitHub</span><span class="skill-card__level">92%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="92"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal delay-1">
+              <div class="skill-card__icon skill-card__icon--docker">🐳</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>Docker / Linux</span><span class="skill-card__level">72%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="72"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal delay-2">
+              <div class="skill-card__icon skill-card__icon--figma">Fg</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>Figma / 设计系统</span><span class="skill-card__level">68%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="68"></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal delay-3">
+              <div class="skill-card__icon skill-card__icon--vscode">VS</div>
+              <div class="skill-card__body">
+                <div class="skill-card__header">
+                  <span>VSCode / WebStorm</span><span class="skill-card__level">95%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar__fill" data-width="95"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">精选项目</h2>
+        <p class="section__subtitle reveal">我参与或独立完成的代表作品</p>
+        <div class="projects__grid">
+
+          <article class="project-card reveal">
+            <div class="project-card__thumb project-card__thumb--1">
+              <div class="project-card__thumb-inner">
+                <span class="project-card__emoji">🌐</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+              </div>
+              <h3 class="project-card__title">在线协作笔记平台</h3>
+              <p class="project-card__desc">
+                支持多用户实时协作编辑的 Markdown 笔记应用，集成富文本编辑、标签管理与云同步功能。
+              </p>
+              <div class="project-card__links">
+                <a href="#" class="btn btn--sm btn--outline">查看代码</a>
+                <a href="#" class="btn btn--sm btn--primary">在线预览</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-card__thumb project-card__thumb--2">
+              <div class="project-card__thumb-inner">
+                <span class="project-card__emoji">📊</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">Python</span>
+                <span class="tag">D3.js</span>
+                <span class="tag">Flask</span>
+              </div>
+              <h3 class="project-card__title">数据可视化仪表盘</h3>
+              <p class="project-card__desc">
+                面向学术数据集的交互式可视化平台，提供折线图、热力图、地图等多种图表形式及数据导出功能。
+              </p>
+              <div class="project-card__links">
+                <a href="#" class="btn btn--sm btn--outline">查看代码</a>
+                <a href="#" class="btn btn--sm btn--primary">在线预览</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-2">
+            <div class="project-card__thumb project-card__thumb--3">
+              <div class="project-card__thumb-inner">
+                <span class="project-card__emoji">🤖</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">Vue</span>
+                <span class="tag">OpenAI</span>
+                <span class="tag">FastAPI</span>
+              </div>
+              <h3 class="project-card__title">AI 写作辅助工具</h3>
+              <p class="project-card__desc">
+                集成大语言模型的智能写作助手，支持文章续写、风格转换与摘要提取，内置多轮对话历史管理。
+              </p>
+              <div class="project-card__links">
+                <a href="#" class="btn btn--sm btn--outline">查看代码</a>
+                <a href="#" class="btn btn--sm btn--primary">在线预览</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-3">
+            <div class="project-card__thumb project-card__thumb--4">
+              <div class="project-card__thumb-inner">
+                <span class="project-card__emoji">🛒</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">Prisma</span>
+              </div>
+              <h3 class="project-card__title">极简电商平台</h3>
+              <p class="project-card__desc">
+                全栈电商系统，包含商品管理、购物车、订单追踪与支付集成，采用 SSR 优化首屏加载速度。
+              </p>
+              <div class="project-card__links">
+                <a href="#" class="btn btn--sm btn--outline">查看代码</a>
+                <a href="#" class="btn btn--sm btn--primary">在线预览</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact section section--alt" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">联系我</h2>
+        <p class="section__subtitle reveal">有任何问题或合作意向，欢迎随时联系</p>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="contact__item">
+              <div class="contact__icon">📬</div>
+              <div>
+                <strong>邮件</strong>
+                <p>hello@example.com</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon">💬</div>
+              <div>
+                <strong>微信 / WeChat</strong>
+                <p>zhangmingyuan_dev</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon">🐙</div>
+              <div>
+                <strong>GitHub</strong>
+                <p>github.com/example</p>
+              </div>
+            </div>
+            <div class="contact__socials">
+              <a href="#" class="social-btn" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="Twitter">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                  <path d="M23.953 4.57a10 10 0 0 1-2.825.775 4.958 4.958 0 0 0 2.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 0 0-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 0 0-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 0 1-2.228-.616v.06a4.923 4.923 0 0 0 3.946 4.827 4.996 4.996 0 0 1-2.212.085 4.936 4.936 0 0 0 4.604 3.417 9.867 9.867 0 0 1-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 0 0 7.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0 0 24 4.59z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact__form reveal delay-1" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">姓名</label>
+              <input type="text" id="name" name="name" placeholder="你的姓名" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">邮箱</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">主题</label>
+              <input type="text" id="subject" name="subject" placeholder="消息主题" />
+            </div>
+            <div class="form-group">
+              <label for="message">消息</label>
+              <textarea id="message" name="message" rows="5" placeholder="请输入你的消息…" required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">发送消息 →</button>
+            <div class="form-success" id="formSuccess">✅ 消息已发送，感谢你的联系！</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2024 张明远 · 用 ❤ 和纯 HTML/CSS/JS 构建</p>
+      <a href="#top" class="footer__back-top" aria-label="回到顶部">↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
